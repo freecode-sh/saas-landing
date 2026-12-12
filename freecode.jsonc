@@ -1,0 +1,52 @@
+{
+  "template": {
+    "slug": "saas-landing",
+    "title": "Tack",
+    "kind": "SaaS landing page with a QR generator",
+    "description": "Launch a product page with a working QR maker. Visitors can paste a link, pick an ink color and download a print-ready PNG.",
+    "overview": {
+      "about": "Show a tool in action before explaining it. Change the headline and example URL in index.html, then customize the generator and download in app.js. The included MIT-licensed QRCode.js library runs locally.",
+      "includes": [
+        "Live QR preview and color choices",
+        "PNG download with a white border",
+        "Use cases and expandable FAQ"
+      ]
+    },
+    "tags": [
+      "Websites",
+      "SaaS",
+      "Landing page"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Tack cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Tack on desktop",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Tack on mobile",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need a QR service or an API key?",
+        "answer": "The bundled encoder creates static QR images in the browser. A changed destination needs a new image."
+      }
+    ]
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

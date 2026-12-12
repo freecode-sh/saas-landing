@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tack · QR codes for print</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="vendor/qrcode.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#top"><b>✳</b> Tack</a>
+      <nav><a href="#ideas">Use cases</a><a href="#faq">FAQ</a></nav>
+      <a class="pill" href="#create">Make a QR code ↓</a>
+    </header>
+    <main id="top">
+      <section id="create">
+        <div class="copy">
+          <h1>
+            Stick a link<br />
+            <i>anywhere.</i>
+          </h1>
+          <p>
+            Make a QR code for your next poster, business card or coffee menu. Free, with no
+            sign-up.
+          </p>
+          <form>
+            <label for="url">Where should it go?</label>
+            <div class="bar">
+              <input
+                type="url"
+                id="url"
+                value="https://freecode.sh"
+                required
+                maxlength="350"
+              /><button>Generate ↗</button>
+            </div>
+            <output aria-live="polite"></output>
+          </form>
+        </div>
+        <div class="art">
+          <div class="ticket">
+            <div class="top"><b>✳ Tack</b><span>SCAN ME</span></div>
+            <div id="code" role="img" aria-label="Your QR code"></div>
+            <div id="destination"></div>
+          </div>
+          <div class="ribbon">
+            <div class="choices">
+              <button aria-label="Midnight blue" data-color="#141340"></button>
+              <button aria-label="Carmine" data-color="#ad1937"></button>
+              <button aria-label="Forest green" data-color="#0e573f"></button>
+            </div>
+            <a id="download" download="tack.png">Download PNG ↓</a>
+          </div>
+        </div>
+      </section>
+      <section id="ideas">
+        <h2>Out in the world.</h2>
+        <div class="examples">
+          <article>
+            <span>01 / Food</span>
+            <h3>Café menus</h3>
+            <p>
+              Print a table card that opens your menu. Keep the menu at one address as the seasons
+              change.
+            </p>
+          </article>
+          <article>
+            <span>02 / Music</span>
+            <h3>Gig posters</h3>
+            <p>Turn a passing glance into a ticket sale. Place a code near the date and venue.</p>
+          </article>
+          <article>
+            <span>03 / Work</span>
+            <h3>Portfolios</h3>
+            <p>
+              Put a link to your latest project on the back of your card before your next career
+              fair.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="faq">
+        <h2>Questions?</h2>
+        <details>
+          <summary>How long does my code last?</summary>
+          <p>
+            The image contains the link itself. It will work for as long as your destination stays
+            online. A different URL requires a new code.
+          </p>
+        </details>
+        <details>
+          <summary>What happens to my link?</summary>
+          <p>
+            The generator runs in your browser. The code points directly to your page, without an
+            intermediate tracking service.
+          </p>
+        </details>
+        <details>
+          <summary>How do I check the print?</summary>
+          <p>
+            Keep the white border around the code. Test a sample at its final size with a phone
+            camera before printing a batch.
+          </p>
+        </details>
+      </section>
+    </main>
+  </body>
+</html>
